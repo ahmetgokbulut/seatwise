@@ -1,0 +1,59 @@
+# ── Large binary data & trained-model artefacts ──────────────────
+*.parquet
+*.pkl
+*.pt
+*.ckpt
+*.pth
+*.joblib
+data/raw/
+data/processed/
+data/models/
+
+# ── Databases & runtime caches ───────────────────────────────────
+*.db
+dashboard/sentiment_v2.db
+dashboard/sentiment_cache.db
+dashboard/users_db.json
+
+# ── Python ───────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# ── Virtual environments ─────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+dashboard/venv/
+
+# ── Environment / secrets ────────────────────────────────────────
+.env
+.env.*
+*.pem
+*.key
+
+# ── Logs & temp ──────────────────────────────────────────────────
+*.log
+*.tmp
+*.bak
+*.spec
+build/
+dist/
+
+# ── IDE / editor ─────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS junk ──────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+Thumbs.db
+Desktop.ini
