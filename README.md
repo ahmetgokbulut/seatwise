@@ -17,12 +17,15 @@ Seatwise is a research-grade decision-support system for airline revenue managem
 
 Over 300 Monte-Carlo scenarios spanning routes (long-haul / short-haul / leisure / business), cabins (economy / business) and seasons (summer / winter):
 
-| Metric | Static EMSR baseline | Seatwise dynamic | Result |
-| --- | --- | --- | --- |
-| Mean revenue lift | — | — | **+28.26%** (95% CI ±3.2%) |
-| Scenarios above baseline | — | — | **291 / 300** (97.0%) |
-| Best scenario lift | — | — | +180.9% (IST–BEY economy, winter) |
-| Worst scenario lift | — | — | −5.7% (IST–YYZ business, summer) |
+| Metric | Value |
+| --- | --- |
+| Mean baseline revenue per scenario (static EMSR) | **$1,217,577** |
+| Mean dynamic revenue per scenario (Seatwise) | **$1,485,212** |
+| Aggregate revenue lift | **+21.98%** (+$267,635 per scenario) |
+| Per-scenario mean lift | **+28.26%** (95% CI ±3.15%) |
+| Scenarios above baseline | **291 / 300** (97.0%) |
+| Best scenario lift | +180.9% (IST–BEY economy, winter) |
+| Worst scenario lift | −5.7% (IST–YYZ business, summer) |
 
 **Model accuracy**
 
