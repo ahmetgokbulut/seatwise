@@ -148,4 +148,4 @@ MIT — see [`LICENSE`](LICENSE).
 
 ## Author
 
-**ahmetgokbulut** — Industrial Engineering & Computer Engineering double major, Kadir Has University.
+[@ahmetgokbulut](https://github.com/ahmetgokbulut)
